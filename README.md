@@ -31,3 +31,6 @@ Primary Advantage: Shifts from expensive 1-to-1 kinetic hits to a 1-to-many, low
 ​1. Dispersion vs. Upper-Level Wind: What minimum particulate mass per dispenser is needed to maintain a lethal intake concentration across a ~15–20 m corridor in 40–80 mph winds for a 5–10 second window?
 ​2. Micro-Turbojet Ingestion Threshold: Live test-stand ingestion testing (on a representative TJ80/TJ150-class turbine) to find the exact particle size, density, and material mix that reliably triggers flameout or rotor seizure within 1–2 seconds.
 ​3. Downwind Fallout / Range Safety: Quantifying how quickly a localized aerosol/fiber cloud dilutes downwind to prevent collateral FOD to friendly aircraft or equipment.
+
+![Two-Stage Barrier Pod Simulation](barrier_sim.png)
+
