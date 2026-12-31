@@ -32,5 +32,14 @@ Primary Advantage: Shifts from expensive 1-to-1 kinetic hits to a 1-to-many, low
 ​2. Micro-Turbojet Ingestion Threshold: Live test-stand ingestion testing (on a representative TJ80/TJ150-class turbine) to find the exact particle size, density, and material mix that reliably triggers flameout or rotor seizure within 1–2 seconds.
 ​3. Downwind Fallout / Range Safety: Quantifying how quickly a localized aerosol/fiber cloud dilutes downwind to prevent collateral FOD to friendly aircraft or equipment.
 
+## 6. Simulation Output & Validation
+
+- **Configuration:** 6 staggered dispensers, 3.0s lead time, 12.0m initial burst radius
+- **Particle Density (Test 1):** 122.8–140.7 mg/m³ at intercept (threshold ≥ 100 mg/m³)
+- **Monte Carlo Hit Rate (Test 2):** 801/1000 (**80.1%**, target ≥ 70%)
+
+![Two-Stage Barrier Pod Simulation](barrier_sim.png)
+
+
 ![Two-Stage Barrier Pod Simulation](barrier_sim.png)
 
